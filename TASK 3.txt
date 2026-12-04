@@ -1,6 +1,5 @@
 #include <iostream>
 using namespace std;
-
 int main() {
     double balance = 1000;
     int choice;
