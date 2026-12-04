@@ -1,1 +1,30 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int x, y;
+    char op;
+    cin >> x >> op >> y;
+    if (op == '+') {
+        cout << "Result = " << x + y;
+    }
+    else if (op == '-') {
+        cout << "Result = " << x - y;
+    }
+    else if (op == '*') {
+        cout << "Result = " << x * y;
+    }
+    else if (op == '/') {
+        if (y == 0) {
+            cout << "Cannot divide by zero";
+        }
+        else {
+            cout << "Result = " << x / y;
+        }
+    }
+    else {
+        cout << "Invalid Operator";
+    }
+
+    return 0;
+}
 
