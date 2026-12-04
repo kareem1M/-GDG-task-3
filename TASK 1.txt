@@ -1,26 +1,25 @@
+
 #include <iostream>
 using namespace std;
+
 int main() {
-    int a, b, c;
-    cin>>a>>b>>c;
-
-    if (a > 0 && b > 0 && c > 0 &&
-        a + b > c && a + c > b && b + c > a) {
-
-        cout<<"Valid Triangle"<<endl;
-
-        if (a == b && b == c) {
-            cout<<"Equilateral";
+    int x, y, z;
+    cin >> x >> y >> z;
+    if (x > 0 && y > 0 && z > 0 &&
+        x + y > z && x + z > y && y + z > x) {
+        cout << "Valid Triangle" << endl;
+        if (x == y && y == z) {
+            cout << "Equilateral";
         }
-        else if (a == b || a == c || b == c) {
-            cout<<"Isosceles";
+        else if (x == y || x == z || y == z) {
+            cout << "Isosceles";
         }
         else {
-            cout<<"Scalene";
+            cout << "Scalene";
         }
     }
     else {
-        cout<<"Invalid Triangle";
+        cout << "Invalid Triangle";
     }
 
     return 0;
